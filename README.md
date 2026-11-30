@@ -341,4 +341,6 @@ Completed project work includes:
 - Activity and sequence diagrams.
 - Incremental development using Git and GitHub.
 
-The dashboard layout and main workflows have been reviewed manually. All four existing automated calculation tests passed in the latest local run. The project is in **final documentation and release preparation**, ahead of submission and presentation.
+The dashboard layout and main workflows have been reviewed manually. All four existing automated calculation tests passed in the latest local run. The project has been completed, tested, and documented. Version **v1.0.0** has been officially released on GitHub.
+
+**Official Release:** [EnergyWise v1.0.0](https://github.com/Golansamet/semestral-work-ite/releases/tag/v1.0.0)
